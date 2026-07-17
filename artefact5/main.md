@@ -1,5 +1,8 @@
 # Artifact 5 Main
 
+> ⚠️ **Format reference.** This artifact was built on a prior reference codebase (Cal.diy / `caldiy-masterclass`). The canonical bootcamp practice codebase is now [`tududi-agentic`](https://github.com/killroy192/tududi-agentic) — see `artefact3/` for a live worked example on Tudi. Use this as a **shape and quality reference**, not a code reference.
+
+
 **Feature slug:** `instant-meeting`
 **Pull request:**: https://github.com/killroy192/caldiy-masterclass/pull/2
 

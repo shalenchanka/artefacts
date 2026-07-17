@@ -1,5 +1,8 @@
 # Artifact 4 Main
 
+> ⚠️ **Format reference.** This artifact was built on a prior reference codebase (Cal.diy / `caldiy-masterclass`). The canonical bootcamp practice codebase is now [`tududi-agentic`](https://github.com/killroy192/tududi-agentic) — see `artefact3/` for a live worked example on Tudi. Use this as a **shape and quality reference**, not a code reference.
+
+
 **Scope:** AI-assisted engineering opportunities mapped to a generic SDLC feedback loop, applied to Cal.diy (`caldiy-masterclass`)  
 **Repo evidence:** https://github.com/killroy192/caldiy-masterclass (artefacts 1–2: `AGENTS.md`, verifier subagent, Miro MCP)
 
