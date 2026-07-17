@@ -8,8 +8,7 @@ You are working in a workspace with two projects:
 
 ## Artifacts Repo conventions
 
-- Stories live under `artefacts/stories/`.
-- Specs live under `artefacts/specs/`
-- Plans live under `artefacts/plans/`
-- Context maps live under `artefacts/contex-maps/`
-- Verification plans live under `artefacts/verification/`
+- Stories live under `stories/`.
+- Each artifact lives in its own `artefactN/` folder with a `main.md` plus its supporting files
+  (e.g. `artefact3/` holds the spec, plan, context map, and verification for the worked example).
+- Reusable Cursor configuration (skills, agents, MCP) lives under `.cursor/`.
